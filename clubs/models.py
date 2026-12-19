@@ -1,8 +1,6 @@
 from django.db import models
 from django.conf import settings
 
-
-
 class Club(models.Model):
     name = models.CharField(max_length=100, unique=True)
     slug = models.SlugField(max_length=200, unique=True)
@@ -13,8 +11,6 @@ class Club(models.Model):
 
     def __str__(self):
         return self.name
-
-
 
 class ClubMembership(models.Model):
 

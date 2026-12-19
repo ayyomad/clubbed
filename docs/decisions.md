@@ -97,6 +97,11 @@ Entries marked `TODO (yours)` need the reason written in your own words. If you 
 - **Decision:** Secrets and per-machine settings live in `.env` (read with python-decouple) and are never committed.
 - **Reason:** The same code runs locally and in production, and only the configuration differs.
 
+
+## 13. event foregin key to the user
+- I used PROTECT so that a club cannot be deleted while it still has events associated with it.
+- created_by user cannot be deleted while they are still associated with events they created 
+
 ---
 
 ## Learnings
